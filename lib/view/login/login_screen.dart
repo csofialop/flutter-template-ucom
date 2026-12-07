@@ -82,12 +82,42 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(
                     height: 4,
                   ),
+
                   Text(
                     "Ingrese a cuenta",
                     style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                           fontWeight: FontWeight.w500,
                           fontSize: 16,
                           color: const Color(0xffA2A0A8),
+                        ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  Text(
+                    "Sofía Cáceres",
+                    style: Theme.of(context).textTheme.titleLarge!.copyWith(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 20,
+                        ),
+                  ),
+
+                  const SizedBox(height: 4),
+
+                  Text(
+                    "Examen Extraordinario – UCOM",
+                    style: Theme.of(context).textTheme.bodyMedium!.copyWith(
+                          fontWeight: FontWeight.w500,
+                          fontSize: 16,
+                        ),
+                  ),
+
+                  const SizedBox(height: 4),
+
+                  Text(
+                    "2026",
+                    style: Theme.of(context).textTheme.bodyMedium!.copyWith(
+                          fontSize: 14,
                         ),
                   ),
 
